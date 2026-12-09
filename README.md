@@ -24,10 +24,11 @@
   </tr>
 </table>
 
+
 <h2 align="center">My skills</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,java,c,cpp,mysql,mssql,windows,linux,git,github,vscode,figma&perline=8" />
 </p>
 
 <h2 align="center">Socials</h2>
